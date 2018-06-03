@@ -1,6 +1,8 @@
 Sometimes it is nice to connect to the Terminal Tedium using a GUI.
 
-# Using Apple Filing Protocol
+# OSX Finder
+
+## Using Apple Filing Protocol
 
 1. Install Netatalk on Raspberry Pi
 
@@ -10,7 +12,7 @@ Sometimes it is nice to connect to the Terminal Tedium using a GUI.
 
     `open afp://192.168.0.104`
 
-# Using Samba
+## Using Samba
 
 1. Install Samba on Raspberry Pi
 
